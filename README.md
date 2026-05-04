@@ -1,0 +1,48 @@
+# 💃 Twirls & Relove – React Company Website
+
+## 📌 Overview
+Twirls & Relove is a modern React.js web application designed to promote affordable and sustainable access to pre-owned matric dance dresses. The platform allows users to browse dresses, view detailed product information, and interact with a simple shopping cart system.
+
+This project was developed as part of an academic assignment to demonstrate core React concepts and front-end development skills.
+
+---
+
+## 🚀 Features
+
+- 🏠 Multi-page website (Home, About, Products, Blog, Contact)
+- 🛍️ Dynamic product listing using `map()`
+- 🔍 Product details page with React Router parameters
+- 🛒 Functional cart system:
+  - Add to cart
+  - Increase/decrease quantity
+  - Dynamic cart count in navbar
+  - Total price calculation
+- 👥 Team section on About page
+- 📰 Blog section with styled posts
+- 📩 Contact form UI
+- 🎨 Clean and responsive design
+
+---
+
+## 🛠️ Technologies Used
+
+- React.js
+- React Router DOM
+- JavaScript (ES6)
+- HTML5
+- CSS3
+
+---
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository:
+git clone https://github.com/RatiloeMbonani/twirl-relove-website.git
+
+2. Install dependencies:
+npm install
+
+3. Run the app:
+npm start
+
+
